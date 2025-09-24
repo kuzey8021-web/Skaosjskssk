@@ -1,0 +1,184 @@
+[
+  [
+    {"soru":"Gökyüzü ne renktir?","cevaplar":["Mavi","Yeşil","Kırmızı"],"dogru":0},
+    {"soru":"İnek ne der?","cevaplar":["Miyav","Möö","Hav"],"dogru":1},
+    {"soru":"1 + 1 kaç eder?","cevaplar":["2","3","4"],"dogru":0},
+    {"soru":"Güneş gece görünür mü?","cevaplar":["Evet","Hayır","Bazen"],"dogru":1},
+    {"soru":"Elma hangi renkte olabilir?","cevaplar":["Kırmızı","Mavi","Siyah"],"dogru":0},
+    {"soru":"Balık nerede yaşar?","cevaplar":["Denizde","Ağaçta","Kumda"],"dogru":0},
+    {"soru":"Kuşlar ne yapar?","cevaplar":["Yüzer","Uçar","Zıplar"],"dogru":1},
+    {"soru":"Ay hangi zamanda görünür?","cevaplar":["Gece","Gündüz","Sabah"],"dogru":0},
+    {"soru":"Arı ne yapar?","cevaplar":["Bal yapar","Uçmaz","Miyavlar"],"dogru":0},
+    {"soru":"4 - 2 kaç eder?","cevaplar":["1","2","3"],"dogru":1}
+  ],
+  [
+    {"soru":"Karpuzun rengi nedir?","cevaplar":["Kırmızı içi","Mavi","Sarı"],"dogru":0},
+    {"soru":"Kedi ne der?","cevaplar":["Miyav","Hav","Möö"],"dogru":0},
+    {"soru":"5 - 3 kaç eder?","cevaplar":["1","2","4"],"dogru":1},
+    {"soru":"Gözümüzle ne yaparız?","cevaplar":["Duyarız","Görürüz","Koşarız"],"dogru":1},
+    {"soru":"Çiçekler nerede açar?","cevaplar":["Toprakta","Gökyüzünde","Denizde"],"dogru":0},
+    {"soru":"Ekmek neyle yapılır?","cevaplar":["Un","Taş","Demir"],"dogru":0},
+    {"soru":"Tavşan ne yer?","cevaplar":["Havuç","Balık","Pasta"],"dogru":0},
+    {"soru":"Güneş sıcak mı?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Yağmurdan sonra ne çıkar?","cevaplar":["Gökkuşağı","Deniz","Güneş tutulması"],"dogru":0},
+    {"soru":"3 + 2 kaç eder?","cevaplar":["4","5","6"],"dogru":1}
+  ],
+  [
+    {"soru":"Deniz hangi renktir?","cevaplar":["Mavi","Kırmızı","Mor"],"dogru":0},
+    {"soru":"Köpek ne der?","cevaplar":["Miyav","Hav","Cik"],"dogru":1},
+    {"soru":"2 + 3 kaç eder?","cevaplar":["6","5","4"],"dogru":1},
+    {"soru":"Yemek neyle yenir?","cevaplar":["Çatal","Taş","Ayakkabı"],"dogru":0},
+    {"soru":"Gece gökyüzünde ne parlar?","cevaplar":["Yıldız","Çiçek","Karpuz"],"dogru":0},
+    {"soru":"Elma bir meyve midir?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Bal arısı ne üretir?","cevaplar":["Bal","Süt","Ekmek"],"dogru":0},
+    {"soru":"Ay dondurma mıdır?","cevaplar":["Hayır","Evet","Bazen"],"dogru":0},
+    {"soru":"1 + 0 kaç eder?","cevaplar":["0","1","2"],"dogru":1},
+    {"soru":"Tavuk yumurta yapar mı?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0}
+  ],
+  [
+    {"soru":"Arabanın kaç tekeri vardır?","cevaplar":["4","2","6"],"dogru":0},
+    {"soru":"Okulda ne yapılır?","cevaplar":["Uyunur","Oyun oynanır","Ders çalışılır"],"dogru":2},
+    {"soru":"Güneş batınca ne olur?","cevaplar":["Gece","Sabah","Öğle"],"dogru":0},
+    {"soru":"Ayakkabı nereye giyilir?","cevaplar":["Ayağa","Kafaya","Ele"],"dogru":0},
+    {"soru":"Su içilir mi?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Ağaçlarda ne olur?","cevaplar":["Yaprak","Su","Güneş"],"dogru":0},
+    {"soru":"Domates bir sebze midir?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Kışın hava nasıl olur?","cevaplar":["Soğuk","Sıcak","Renkli"],"dogru":0},
+    {"soru":"Süt hangi hayvandan gelir?","cevaplar":["İnek","Kuş","Balık"],"dogru":0},
+    {"soru":"0 + 5 kaç eder?","cevaplar":["5","4","6"],"dogru":0}
+  ],
+  [
+    {"soru":"Gökyüzünde gündüz ne vardır?","cevaplar":["Güneş","Ay","Yıldız"],"dogru":0},
+    {"soru":"Masa nereye konur?","cevaplar":["Odaya","Gökyüzüne","Denize"],"dogru":0},
+    {"soru":"Yaşadığımız gezegenin adı nedir?","cevaplar":["Mars","Dünya","Ay"],"dogru":1},
+    {"soru":"İnsanların kaç gözü vardır?","cevaplar":["2","3","1"],"dogru":0},
+    {"soru":"Pencere neden yapılır?","cevaplar":["Camdan bakmak","Yemek yemek","Oynamak"],"dogru":0},
+    {"soru":"Muz hangi renktir?","cevaplar":["Sarı","Kırmızı","Mavi"],"dogru":0},
+    {"soru":"Yağmur nereye düşer?","cevaplar":["Yere","Gökyüzüne","Ay"],"dogru":0},
+    {"soru":"Deniz neyle dolar?","cevaplar":["Su","Kum","Hava"],"dogru":0},
+    {"soru":"3 - 1 kaç eder?","cevaplar":["2","3","1"],"dogru":0},
+    {"soru":"İnsan yürümek için ne kullanır?","cevaplar":["Ayak","El","Göz"],"dogru":0}
+  ]
+][
+  [
+    {"soru":"Elma hangi renktir?","cevaplar":["Kırmızı","Yeşil","Mavi"],"dogru":0},
+    {"soru":"Köpek ne der?","cevaplar":["Miyav","Hav","Möö"],"dogru":1},
+    {"soru":"2 + 2 kaç eder?","cevaplar":["3","4","5"],"dogru":1},
+    {"soru":"Kuş uçar mı?","cevaplar":["Evet","Hayır","Bazen"],"dogru":0},
+    {"soru":"Güneş hangi renktir?","cevaplar":["Sarı","Mavi","Kırmızı"],"dogru":0},
+    {"soru":"Muz hangi renktir?","cevaplar":["Sarı","Kırmızı","Mavi"],"dogru":0},
+    {"soru":"İnek ne içer?","cevaplar":["Süt","Su","Bal"],"dogru":0},
+    {"soru":"Ay geceleri görünür mü?","cevaplar":["Evet","Hayır","Bazen"],"dogru":0},
+    {"soru":"Bal arısı ne üretir?","cevaplar":["Bal","Süt","Çiçek"],"dogru":0},
+    {"soru":"3 - 1 kaç eder?","cevaplar":["2","1","3"],"dogru":0}
+  ],
+  [
+    {"soru":"Deniz hangi renktir?","cevaplar":["Mavi","Yeşil","Siyah"],"dogru":0},
+    {"soru":"Kedi ne der?","cevaplar":["Miyav","Hav","Möö"],"dogru":0},
+    {"soru":"5 - 2 kaç eder?","cevaplar":["2","3","4"],"dogru":1},
+    {"soru":"Gözümüzle ne yaparız?","cevaplar":["Görürüz","Duyarız","Koşarız"],"dogru":0},
+    {"soru":"Çiçekler nerede açar?","cevaplar":["Toprakta","Gökyüzünde","Denizde"],"dogru":0},
+    {"soru":"Ekmek neyle yapılır?","cevaplar":["Un","Taş","Demir"],"dogru":0},
+    {"soru":"Tavşan ne yer?","cevaplar":["Havuç","Balık","Pasta"],"dogru":0},
+    {"soru":"Güneş sıcak mı?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Yağmurdan sonra ne çıkar?","cevaplar":["Gökkuşağı","Deniz","Güneş tutulması"],"dogru":0},
+    {"soru":"3 + 2 kaç eder?","cevaplar":["4","5","6"],"dogru":1}
+  ],
+  [
+    {"soru":"Araba kaç tekerlidir?","cevaplar":["4","2","3"],"dogru":0},
+    {"soru":"Okulda ne yapılır?","cevaplar":["Ders çalışılır","Oyun oynanır","Uyunur"],"dogru":0},
+    {"soru":"Güneş batınca ne olur?","cevaplar":["Gece","Sabah","Öğle"],"dogru":0},
+    {"soru":"Ayakkabı nereye giyilir?","cevaplar":["Ayağa","Kafaya","Ele"],"dogru":0},
+    {"soru":"Su içilir mi?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Ağaçlarda ne olur?","cevaplar":["Yaprak","Su","Güneş"],"dogru":0},
+    {"soru":"Domates sebze midir?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Kışın hava nasıl olur?","cevaplar":["Soğuk","Sıcak","Ilıman"],"dogru":0},
+    {"soru":"Süt hangi hayvandan gelir?","cevaplar":["İnek","Kuş","Balık"],"dogru":0},
+    {"soru":"0 + 5 kaç eder?","cevaplar":["5","4","6"],"dogru":0}
+  ],
+  [
+    {"soru":"Gökyüzünde gündüz ne vardır?","cevaplar":["Güneş","Ay","Yıldız"],"dogru":0},
+    {"soru":"Masa nereye konur?","cevaplar":["Odaya","Gökyüzüne","Denize"],"dogru":0},
+    {"soru":"Yaşadığımız gezegen hangisi?","cevaplar":["Mars","Dünya","Venüs"],"dogru":1},
+    {"soru":"İnsan kaç göze sahiptir?","cevaplar":["2","3","1"],"dogru":0},
+    {"soru":"Pencere neden yapılır?","cevaplar":["Camdan bakmak","Yemek yemek","Oynamak"],"dogru":0},
+    {"soru":"Muzun rengi nedir?","cevaplar":["Sarı","Kırmızı","Mavi"],"dogru":0},
+    {"soru":"Yağmur nereye düşer?","cevaplar":["Yere","Gökyüzüne","Ay"],"dogru":0},
+    {"soru":"Deniz ne ile dolar?","cevaplar":["Su","Kum","Hava"],"dogru":0},
+    {"soru":"3 - 1 kaç eder?","cevaplar":["2","1","3"],"dogru":0},
+    {"soru":"İnsan yürümek için ne kullanır?","cevaplar":["Ayak","El","Göz"],"dogru":0}
+  ],
+  [
+    {"soru":"Karpuz ne renktir?","cevaplar":["Kırmızı içi","Yeşil","Sarı"],"dogru":0},
+    {"soru":"Kedi ne der?","cevaplar":["Miyav","Hav","Möö"],"dogru":0},
+    {"soru":"5 - 4 kaç eder?","cevaplar":["1","2","3"],"dogru":0},
+    {"soru":"Balık suda mı yaşar?","cevaplar":["Evet","Hayır","Bazen"],"dogru":0},
+    {"soru":"Güneş hangi zamanda parlar?","cevaplar":["Gündüz","Gece","Sabah"],"dogru":0},
+    {"soru":"Ay geceleri görünür mü?","cevaplar":["Evet","Hayır","Bazen"],"dogru":0},
+    {"soru":"Elma bir meyve midir?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Arı ne üretir?","cevaplar":["Bal","Süt","Çiçek"],"dogru":0},
+    {"soru":"1 + 2 kaç eder?","cevaplar":["2","3","4"],"dogru":1},
+    {"soru":"Tavuk yumurta yapar mı?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0}
+  ]
+][
+  [
+    {"soru":"Köpek ne der?","cevaplar":["Miyav","Hav","Möö"],"dogru":1},
+    {"soru":"Elma hangi renktir?","cevaplar":["Kırmızı","Mavi","Yeşil"],"dogru":0},
+    {"soru":"2 + 3 kaç eder?","cevaplar":["4","5","6"],"dogru":1},
+    {"soru":"Kuşlar uçar mı?","cevaplar":["Evet","Hayır","Bazen"],"dogru":0},
+    {"soru":"Güneş hangi renktir?","cevaplar":["Sarı","Mavi","Kırmızı"],"dogru":0},
+    {"soru":"Muz hangi renktir?","cevaplar":["Sarı","Kırmızı","Mavi"],"dogru":0},
+    {"soru":"İnek ne içer?","cevaplar":["Süt","Su","Bal"],"dogru":0},
+    {"soru":"Ay geceleri görünür mü?","cevaplar":["Evet","Hayır","Bazen"],"dogru":0},
+    {"soru":"Bal arısı ne üretir?","cevaplar":["Bal","Süt","Çiçek"],"dogru":0},
+    {"soru":"3 - 2 kaç eder?","cevaplar":["1","2","3"],"dogru":0}
+  ],
+  [
+    {"soru":"Deniz hangi renktir?","cevaplar":["Mavi","Yeşil","Siyah"],"dogru":0},
+    {"soru":"Kedi ne der?","cevaplar":["Miyav","Hav","Möö"],"dogru":0},
+    {"soru":"5 - 1 kaç eder?","cevaplar":["3","4","5"],"dogru":1},
+    {"soru":"Gözümüzle ne yaparız?","cevaplar":["Görürüz","Duyarız","Koşarız"],"dogru":0},
+    {"soru":"Çiçekler nerede açar?","cevaplar":["Toprakta","Gökyüzünde","Denizde"],"dogru":0},
+    {"soru":"Ekmek ne ile yapılır?","cevaplar":["Un","Taş","Demir"],"dogru":0},
+    {"soru":"Tavşan ne yer?","cevaplar":["Havuç","Balık","Pasta"],"dogru":0},
+    {"soru":"Güneş sıcak mı?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Yağmurdan sonra ne çıkar?","cevaplar":["Gökkuşağı","Deniz","Güneş"],"dogru":0},
+    {"soru":"3 + 1 kaç eder?","cevaplar":["3","4","5"],"dogru":1}
+  ],
+  [
+    {"soru":"Araba kaç tekerlidir?","cevaplar":["4","2","3"],"dogru":0},
+    {"soru":"Okulda ne yapılır?","cevaplar":["Ders çalışılır","Oyun oynanır","Uyunur"],"dogru":0},
+    {"soru":"Güneş batınca ne olur?","cevaplar":["Gece","Sabah","Öğle"],"dogru":0},
+    {"soru":"Ayakkabı nereye giyilir?","cevaplar":["Ayağa","Kafaya","Ele"],"dogru":0},
+    {"soru":"Su içilir mi?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Ağaçlarda ne olur?","cevaplar":["Yaprak","Su","Güneş"],"dogru":0},
+    {"soru":"Domates sebze midir?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Kışın hava nasıl olur?","cevaplar":["Soğuk","Sıcak","Ilıman"],"dogru":0},
+    {"soru":"Süt hangi hayvandan gelir?","cevaplar":["İnek","Kuş","Balık"],"dogru":0},
+    {"soru":"0 + 3 kaç eder?","cevaplar":["3","2","4"],"dogru":0}
+  ],
+  [
+    {"soru":"Gökyüzünde gündüz ne vardır?","cevaplar":["Güneş","Ay","Yıldız"],"dogru":0},
+    {"soru":"Masa nereye konur?","cevaplar":["Odaya","Gökyüzüne","Denize"],"dogru":0},
+    {"soru":"Yaşadığımız gezegen hangisi?","cevaplar":["Mars","Dünya","Venüs"],"dogru":1},
+    {"soru":"İnsan kaç göze sahiptir?","cevaplar":["2","3","1"],"dogru":0},
+    {"soru":"Pencere neden yapılır?","cevaplar":["Camdan bakmak","Yemek yemek","Oynamak"],"dogru":0},
+    {"soru":"Muzun rengi nedir?","cevaplar":["Sarı","Kırmızı","Mavi"],"dogru":0},
+    {"soru":"Yağmur nereye düşer?","cevaplar":["Yere","Gökyüzüne","Ay"],"dogru":0},
+    {"soru":"Deniz ne ile dolar?","cevaplar":["Su","Kum","Hava"],"dogru":0},
+    {"soru":"2 + 2 kaç eder?","cevaplar":["3","4","5"],"dogru":1},
+    {"soru":"İnsan yürümek için ne kullanır?","cevaplar":["Ayak","El","Göz"],"dogru":0}
+  ],
+  [
+    {"soru":"Karpuz ne renktir?","cevaplar":["Kırmızı içi","Yeşil","Sarı"],"dogru":0},
+    {"soru":"Kedi ne der?","cevaplar":["Miyav","Hav","Möö"],"dogru":0},
+    {"soru":"4 - 2 kaç eder?","cevaplar":["2","1","3"],"dogru":0},
+    {"soru":"Balık suda mı yaşar?","cevaplar":["Evet","Hayır","Bazen"],"dogru":0},
+    {"soru":"Güneş hangi zamanda parlar?","cevaplar":["Gündüz","Gece","Sabah"],"dogru":0},
+    {"soru":"Ay geceleri görünür mü?","cevaplar":["Evet","Hayır","Bazen"],"dogru":0},
+    {"soru":"Elma bir meyve midir?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0},
+    {"soru":"Arı ne üretir?","cevaplar":["Bal","Süt","Çiçek"],"dogru":0},
+    {"soru":"1 + 1 kaç eder?","cevaplar":["2","1","3"],"dogru":0},
+    {"soru":"Tavuk yumurta yapar mı?","cevaplar":["Evet","Hayır","Bilmiyorum"],"dogru":0}
+  ]
+]
